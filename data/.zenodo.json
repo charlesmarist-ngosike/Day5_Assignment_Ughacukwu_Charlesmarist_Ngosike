@@ -1,0 +1,10 @@
+{
+  "title": "AI and Machine Learning in Drug Discovery: EGFR Random Forest Model",
+  "creators": [
+    {
+      "name": "Ughachukwu Charlesmarist Ngosike"
+    }
+  ],
+  "description": "A Random Forest regression model for predicting EGFR inhibitor potency (pIC50) using molecular fingerprints.",
+  "license": "MIT"
+}
